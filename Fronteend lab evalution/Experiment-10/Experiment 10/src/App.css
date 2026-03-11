@@ -1,0 +1,25 @@
+/* Basic App styles */
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+  padding: 0;
+}
+
+.main-content {
+  padding: 10px 0;
+}
